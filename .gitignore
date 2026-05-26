@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+nenv/
+
+# Model weights
+*.pth
+
+# Config
+pyvenv.cfg
